@@ -1,0 +1,16 @@
+ #include <iostream>
+using namespace std;
+
+int main() {
+    int number,  reversed = 0, remainder;
+    cout << "Enter a number: ";
+    cin >> number;
+    while (number != 0) {
+        remainder = number % 10;
+        reversed = reversed * 10 + remainder;
+        number /= 10;
+    }
+    cout<<reversed;
+
+    return 0;
+}
